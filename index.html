@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Трофейная охота в Зауралье - демо</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-flag">Демо для Курганского общества охотников и рыболовов · прототип сайта от JuliaDirect</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Трофейная охота в Зауралье<small>Курганское общество охотников и рыболовов</small></a>
+    <nav aria-label="Разделы">
+      <a href="kosulya.html">Косуля на реву</a>
+      <a href="#baza">База</a>
+      <a href="#trofei">Трофеи</a>
+      <a href="#inostrancam">Иностранцам</a>
+      <a href="#kontakty">Контакты</a>
+    </nav>
+    <div class="lang" aria-label="Язык сайта">
+      <span aria-current="true">RU</span>
+      <span title="Появится в полной версии">EN</span>
+      <span title="Появится в полной версии">DE</span>
+    </div>
+    <a class="btn small" href="zayavka.html">Оставить заявку</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-main">
+      <h1>Трофейная охота на сибирскую косулю и лося в Зауралье</h1>
+      <p>Два угодья общества, больше 70 тысяч гектаров. За последние годы принято около 200 иностранных охотников.</p>
+      <div class="hero-photo">
+        <picture>
+          <source media="(max-width:860px)" srcset="assets/img/hero-m.jpg">
+          <img src="assets/img/hero.jpg" alt="Трофеи сибирской косули, добытые в угодьях общества">
+        </picture>
+      </div>
+    </div>
+    <form class="quick" action="zayavka.html" method="get">
+      <h2>Узнать свободные даты</h2>
+      <fieldset>
+        <legend>На кого охота</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="zver" value="kosulya" checked> Косуля на реву</label>
+          <label class="opt"><input type="radio" name="zver" value="los"> Лось на реву</label>
+          <label class="opt"><input type="radio" name="zver" value="oba"> Косуля и лось</label>
+          <label class="opt"><input type="radio" name="zver" value="zima"> Осенне-зимняя охота</label>
+        </div>
+      </fieldset>
+      <label class="field"><span>Когда хотите приехать</span>
+        <select name="month">
+          <option value="">Пока не знаю</option>
+          <option value="2027-08">Август 2027</option>
+          <option value="2027-09">Сентябрь 2027</option>
+          <option value="2027-10">Октябрь 2027</option>
+          <option value="2027-11">Ноябрь 2027 - январь 2028</option>
+        </select>
+      </label>
+      <label class="field"><span>Оружие</span>
+        <select name="oruzhie">
+          <option value="">Пока не знаю</option>
+          <option value="own">Свое</option>
+          <option value="rent">Нужна аренда</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Дальше к заявке</button>
+      <p class="hint">Имя и контакты укажете на следующей странице. Паспорт не нужен.</p>
+    </form>
+  </div>
+</section>
+
+<section class="season" id="sezon">
+  <div class="wrap">
+    <h2>Что и когда добывают</h2>
+    <p>Нажмите на полосу, чтобы оставить заявку на эти даты.</p>
+    <div class="cal">
+      <div class="cal-row cal-head">
+        <div class="cal-name"></div>
+        <div class="cal-months"><span>авг</span><span>сен</span><span>окт</span><span>ноя</span><span>дек</span><span>янв</span></div>
+      </div>
+      <div class="cal-row">
+        <div class="cal-name">Самцы косули на реву</div>
+        <div class="cal-track"><a class="bar" style="--from:10.3%;--w:17.4%" href="zayavka.html?zver=kosulya" aria-label="Косуля на реву, 20 августа - 20 сентября">20.08–20.09</a></div>
+      </div>
+      <div class="cal-row">
+        <div class="cal-name">Самцы лося на реву</div>
+        <div class="cal-track"><a class="bar" style="--from:16.85%;--w:16.3%" href="zayavka.html?zver=los" aria-label="Лось на реву, 1 - 30 сентября">1–30.09</a></div>
+      </div>
+      <div class="cal-row">
+        <div class="cal-name">Косуля всех возрастов</div>
+        <div class="cal-track"><a class="bar all" style="--from:33.15%;--w:55.45%" href="zayavka.html?zver=zima" aria-label="Косуля, 1 октября - 10 января">1.10–10.01</a></div>
+      </div>
+      <div class="cal-row">
+        <div class="cal-name">Лось всех возрастов</div>
+        <div class="cal-track"><a class="bar all" style="--from:33.15%;--w:55.45%" href="zayavka.html?zver=zima" aria-label="Лось, 1 октября - 10 января">1.10–10.01</a></div>
+      </div>
+    </div>
+    <p class="note">Точные даты каждого сезона подтверждаются по постановлению губернатора и фиксируются в договоре.</p>
+  </div>
+</section>
+
+<section id="tury">
+  <div class="wrap">
+    <h2>Туры</h2>
+    <div class="tours">
+      <article class="tour-main">
+        <img src="assets/img/kosulya-pole.jpg" alt="Трофей сибирской косули в поле" loading="lazy">
+        <h3>Сибирская косуля на реву</h3>
+        <p class="dates">20 августа – 20 сентября</p>
+        <p>Охота на манок, с вышек или засидок на кормовых полях и с подхода. С каждым охотником свой сопровождающий и транспорт.</p>
+        <a class="btn" href="kosulya.html">Условия охоты на косулю</a>
+      </article>
+      <div class="tour-side">
+        <article>
+          <img src="assets/img/los-pole.jpg" alt="Трофей лося в осенней траве" loading="lazy">
+          <h3>Лось на реву</h3>
+          <p class="dates">1 – 30 сентября</p>
+          <p>На манок, с подхода, с вышек и засидок на гонных участках.</p>
+          <a href="zayavka.html?zver=los">Оставить заявку на лося</a>
+        </article>
+        <article>
+          <h3>Осенне-зимняя охота</h3>
+          <p class="dates">1 октября – 10 января</p>
+          <p>Косуля и лось: с подхода, с засидок, а после снега загоном.</p>
+          <a href="zayavka.html?zver=zima">Оставить заявку на эти даты</a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2>Как проходит поездка</h2>
+      <ol class="steps">
+        <li><b>Заявка</b>Вы пишете, на кого и когда хотите охотиться. В ответ получаете свободные даты и расчет.</li>
+        <li><b>Договор</b>До охоты фиксируем вид животного, даты, стоимость услуг и трофеев.</li>
+        <li><b>Приезд</b>Из аэропорта Кургана встречаем и везем на базу, это входит в услуги.</li>
+        <li><b>Охота</b>Сопровождение один на один, с транспортом.</li>
+        <li><b>Протокол и расчет</b>Вес трофея заносят в протокол, по нему считается окончательная сумма.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>Что входит в тур</h2>
+      <ul class="ticks">
+        <li>разрешение на добычу и стоимость добытых трофеев</li>
+        <li>проживание и полный пансион</li>
+        <li>сопровождение один на один с транспортом</li>
+        <li>предварительная обработка трофея</li>
+        <li>ветеринарные документы, если нужны</li>
+        <li>трансфер из аэропорта Кургана</li>
+      </ul>
+      <p>Трансфер из Екатеринбурга и Тюмени оплачивается отдельно. Стоимость тура рассчитывается под ваши даты и зверя.</p>
+    </div>
+  </div>
+</section>
+
+<section id="baza">
+  <div class="wrap split">
+    <div>
+      <h2>Охотничья база в селе Баярак</h2>
+      <p>60 километров от Кургана по асфальтированной дороге.</p>
+      <ul class="ticks">
+        <li>три гостевые комнаты на 6 человек, в каждой душ и туалет</li>
+        <li>гостиная, столовая и полный пансион</li>
+        <li>баня, беседки и сад во дворе</li>
+      </ul>
+      <h3>Угодья</h3>
+      <table>
+        <tr><th>Угодье</th><th>Площадь</th><th>Местность</th></tr>
+        <tr><td>Чимеевское</td><td>45,2 тыс. га</td><td>Боровлянский бор и лесостепь</td></tr>
+        <tr><td>Заполойское</td><td>25,1 тыс. га</td><td>Илецко-Иковский бор и северная лесостепь</td></tr>
+      </table>
+    </div>
+    <div class="base-grid">
+      <img class="big" src="assets/img/baza-dvor.jpg" alt="Двор охотничьей базы с клумбами" loading="lazy">
+      <img src="assets/img/baza-stolovaya.jpg" alt="Гостиная с накрытым столом" loading="lazy">
+      <img src="assets/img/baza-nomer.jpg" alt="Гостевая комната" loading="lazy">
+      <img src="assets/img/baza-banya.jpg" alt="Предбанник" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="trofei">
+  <div class="wrap">
+    <h2>Трофеи из наших угодий</h2>
+    <div class="gallery">
+      <img src="assets/img/g1.jpg" alt="Трофеи лося и косули после сезона" loading="lazy">
+      <img src="assets/img/g2.jpg" alt="Три пары рогов сибирской косули" loading="lazy">
+      <img src="assets/img/g4.jpg" alt="Ряд трофеев косули на скамье" loading="lazy">
+      <img src="assets/img/g3.jpg" alt="Два трофея косули" loading="lazy">
+      <img src="assets/img/g5.jpg" alt="Трофей сибирской косули в осенней траве" loading="lazy">
+      <img src="assets/img/g6.jpg" alt="Трофей лося на опушке" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="inostrancam">
+  <div class="wrap split">
+    <div>
+      <h2>Иностранным охотникам</h2>
+      <p>Принимаем гостей из других стран по договору. Чтобы успеть оформить разрешения и визу, пишите за 2-3 месяца до поездки.</p>
+      <a class="btn" href="zayavka.html">Оставить заявку</a>
+    </div>
+    <div>
+      <details open>
+        <summary>Нужен ли российский охотничий билет?</summary>
+        <p>Нет. Иностранцу достаточно договора об услугах в сфере охотничьего хозяйства и документа, удостоверяющего личность.</p>
+      </details>
+      <details>
+        <summary>Можно ли приехать со своим оружием?</summary>
+        <p>Разрешение на ввоз оформляет принимающая сторона по вашим данным. Законы некоторых стран, в том числе стран ЕС и США, не разрешают вывозить оружие в Россию. Проверьте это до поездки.</p>
+      </details>
+      <details>
+        <summary>Можно ли взять оружие на месте?</summary>
+        <p>Отметьте это в заявке: ответим, что возможно на ваши даты.</p>
+      </details>
+      <details>
+        <summary>Как добраться?</summary>
+        <p>Через аэропорт Тюмени (150 км, около 3 часов), Екатеринбурга (390 км, 4-5 часов) или Кургана (около часа).</p>
+      </details>
+      <details>
+        <summary>Как платить?</summary>
+        <p>Перечислением на расчетный счет по договору. Карты иностранных банков в России не работают. Способ перевода согласуем заранее.</p>
+      </details>
+      <details>
+        <summary>Что с трофеем?</summary>
+        <p>Проводим предварительную обработку и при необходимости оформляем ветеринарные документы. Правила ввоза зависят от вашей страны, их нужно проверить заранее.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="kontakty">
+  <div class="wrap head-person">
+    <img src="assets/img/rukovoditel.jpg" alt="Владимир Сергеевич Шаршин зимой с трофеем лося" loading="lazy">
+    <div class="contacts">
+      <h2>Шаршин Владимир Сергеевич</h2>
+      <p>Председатель Курганского общества охотников и рыболовов. По вопросам трофейной охоты обращайтесь к нему.</p>
+      <p><a href="tel:+73522452738">+7 (3522) 45-27-38</a></p>
+      <p><a href="mailto:krooooirkurgan@mail.ru">krooooirkurgan@mail.ru</a></p>
+      <p>г. Курган, ул. Савельева, 6</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>Сезон косули начинается 20 августа</h2>
+    <a class="btn" href="zayavka.html?zver=kosulya">Оставить заявку на даты</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Курганская региональная общественная организация «Общество охотников и рыболовов»</p>
+    <p>демо-макет · собрала JuliaDirect, реквизиты ставятся при запуске</p>
+  </div>
+</footer>
+</body>
+</html>

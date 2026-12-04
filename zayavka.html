@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Заявка на охоту - демо</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-flag">Демо для Курганского общества охотников и рыболовов · прототип сайта от JuliaDirect</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Трофейная охота в Зауралье<small>Курганское общество охотников и рыболовов</small></a>
+    <nav aria-label="Разделы">
+      <a href="kosulya.html">Косуля на реву</a>
+      <a href="index.html#baza">База</a>
+      <a href="index.html#trofei">Трофеи</a>
+      <a href="index.html#inostrancam">Иностранцам</a>
+    </nav>
+    <div class="lang" aria-label="Язык сайта">
+      <span aria-current="true">RU</span>
+      <span title="Появится в полной версии">EN</span>
+      <span title="Появится в полной версии">DE</span>
+    </div>
+  </div>
+</header>
+
+<main>
+<section style="padding-top:28px">
+  <div class="wrap form-page">
+    <h1>Заявка на охоту</h1>
+    <p style="margin-top:10px">Заполнение займет около минуты. Паспорт и документы на оружие сейчас не нужны.</p>
+
+    <form class="full" id="zayavka" novalidate>
+      <div class="block">
+        <h2>Какая охота</h2>
+        <fieldset>
+          <legend>На кого, можно выбрать несколько</legend>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="zver" value="kosulya"> Косуля на реву</label>
+            <label class="opt"><input type="checkbox" name="zver" value="los"> Лось на реву</label>
+            <label class="opt"><input type="checkbox" name="zver" value="zima"> Осенне-зимняя охота</label>
+            <label class="opt"><input type="checkbox" name="zver" value="other"> Другое, напишу в комментарии</label>
+          </div>
+        </fieldset>
+        <div class="row">
+          <label class="field"><span>Когда хотите приехать</span>
+            <select name="month">
+              <option value="">Пока не знаю</option>
+              <option value="2027-08">Август 2027</option>
+              <option value="2027-09">Сентябрь 2027</option>
+              <option value="2027-10">Октябрь 2027</option>
+              <option value="2027-11">Ноябрь 2027 - январь 2028</option>
+            </select>
+          </label>
+          <label class="field"><span>На сколько дней</span>
+            <input type="number" name="days" min="1" max="30" inputmode="numeric">
+          </label>
+          <label class="field"><span>Охотников</span>
+            <input type="number" name="hunters" min="1" max="6" value="1" inputmode="numeric">
+          </label>
+          <label class="field"><span>Сопровождающих без охоты</span>
+            <input type="number" name="guests" min="0" max="6" value="0" inputmode="numeric">
+          </label>
+        </div>
+        <fieldset>
+          <legend>Оружие</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="oruzhie" value="own"> Свое</label>
+            <label class="opt"><input type="radio" name="oruzhie" value="rent"> Нужна аренда</label>
+            <label class="opt"><input type="radio" name="oruzhie" value="" checked> Пока не знаю</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Что еще понадобится</legend>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="extra" value="translator"> Переводчик</label>
+            <label class="opt"><input type="checkbox" name="extra" value="transfer"> Трансфер из Екатеринбурга или Тюмени</label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="block">
+        <h2>Как с вами связаться</h2>
+        <div class="row">
+          <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name"></label>
+          <label class="field"><span>Страна</span>
+            <select name="country">
+              <option value="">Выберите</option>
+              <option>Россия</option><option>Беларусь</option><option>Казахстан</option><option>Германия</option><option>Австрия</option><option>Сербия</option><option>Турция</option><option>ОАЭ</option><option>Китай</option><option>Другая страна</option>
+            </select>
+          </label>
+          <label class="field"><span>Почта</span><input type="email" name="email" autocomplete="email"></label>
+          <label class="field"><span>Телефон с кодом страны</span><input type="tel" name="phone" autocomplete="tel"></label>
+        </div>
+        <p class="hint">Достаточно почты или телефона.</p>
+        <fieldset>
+          <legend>Где удобнее получить ответ</legend>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="channel" value="mail" checked> Почта</label>
+            <label class="opt"><input type="radio" name="channel" value="call"> Звонок</label>
+            <label class="opt"><input type="radio" name="channel" value="telegram"> Telegram</label>
+            <label class="opt"><input type="radio" name="channel" value="whatsapp"> WhatsApp</label>
+            <label class="opt"><input type="radio" name="channel" value="max"> MAX</label>
+          </div>
+        </fieldset>
+        <label class="field"><span>Комментарий, если есть</span><textarea name="comment"></textarea></label>
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" name="consent">
+        <span>Согласен на обработку персональных данных. Текст согласия и политика появятся при запуске сайта.</span>
+      </label>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      <button class="btn" type="submit">Отправить заявку</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="tel:+73522452738">+7 (3522) 45-27-38</a>, <a href="mailto:krooooirkurgan@mail.ru">krooooirkurgan@mail.ru</a></p>
+    <p>демо-макет · собрала JuliaDirect, реквизиты ставятся при запуске</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('zayavka');
+  var msg = document.getElementById('msg');
+  var q = new URLSearchParams(location.search);
+
+  // С первого экрана приходят только выбор зверя, месяца и оружия, без личных данных
+  var zver = q.get('zver');
+  var pick = zver === 'oba' ? ['kosulya', 'los'] : [zver];
+  form.querySelectorAll('input[name=zver]').forEach(function (box) {
+    box.checked = pick.indexOf(box.value) !== -1;
+  });
+  if (q.get('month')) form.elements.month.value = q.get('month');
+  var gun = q.get('oruzhie');
+  if (gun === 'own' || gun === 'rent') form.querySelector('input[name=oruzhie][value=' + gun + ']').checked = true;
+
+  function show(kind, text) {
+    msg.className = 'msg ' + kind;
+    msg.textContent = text;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    var email = f.email.value.trim();
+    var phone = f.phone.value.trim();
+    var problems = [];
+    if (!f.name.value.trim()) problems.push('укажите имя');
+    if (!f.country.value) problems.push('выберите страну');
+    if (!email && !phone) problems.push('укажите почту или телефон, чтобы получить ответ');
+    if (email && !/^\S+@\S+\.\S+$/.test(email)) problems.push('проверьте адрес почты');
+    if (!f.consent.checked) problems.push('отметьте согласие на обработку данных');
+    if (problems.length) {
+      show('err', 'Чтобы отправить заявку: ' + problems.join(', ') + '.');
+      return;
+    }
+    // Демо: данные никуда не отправляются и не сохраняются
+    show('ok', 'Это демо-макет: заявка никуда не отправлена и не сохранена. На рабочем сайте здесь появится подтверждение и срок ответа.');
+  });
+})();
+</script>
+</body>
+</html>
