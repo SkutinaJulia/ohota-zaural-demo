@@ -4,6 +4,10 @@
   var navi = document.getElementById('navi');
   var BASE = '55.95512,65.41468';
   var SITE = 'https://yandex.ru/maps/';
+  var EN = document.documentElement.lang === 'en';
+  var TEXT = EN
+    ? { route: 'Open this route in Yandex Maps', point: 'Open this place in Yandex Maps', base: 'Open the lodge in Yandex Maps' }
+    : { route: 'Открыть этот маршрут в Яндекс Картах', point: 'Открыть эту точку в Яндекс Картах', base: 'Открыть базу в Яндекс Картах' };
   places.forEach(function (b) {
     b.addEventListener('click', function () {
       var key = b.dataset.key;
@@ -19,12 +23,12 @@
       });
       if (byRoad) {
         navi.href = SITE + '?rtext=' + encodeURIComponent(b.dataset.from + '~' + BASE) + '&rtt=auto';
-        navi.textContent = 'Открыть этот маршрут в Яндекс Картах';
+        navi.textContent = TEXT.route;
       } else {
         var p = (b.dataset.point || BASE).split(',');
         var ll = encodeURIComponent(p[1] + ',' + p[0]);
         navi.href = SITE + '?z=11&ll=' + ll + '&pt=' + ll;
-        navi.textContent = b.dataset.point ? 'Открыть эту точку в Яндекс Картах' : 'Открыть базу в Яндекс Картах';
+        navi.textContent = b.dataset.point ? TEXT.point : TEXT.base;
       }
     });
   });
